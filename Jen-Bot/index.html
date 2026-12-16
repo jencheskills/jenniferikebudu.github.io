@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="JenBot simple chat assistant">
+<title>JenBot | Chat Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+<main class="page">
+
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">J</span> JenBot</a><span class="online"><i></i> Online</span></header>
+
+<section class="intro"><p class="eyebrow">YOUR PERSONAL CHAT ASSISTANT</p><h1>Simple conversations.<br><span>Helpful answers.</span></h1><p>Say hello to JenBot. Ask a question and let's get chatting.</p></section>
+
+<section class="chat-card" aria-label="JenBot chat">
+
+<div class="chat-header"><div class="avatar">J</div><div class="bot-info"><b>JenBot Assistant</b><small><i></i> Ready to chat</small></div><button id="clearChat" class="clear">Clear chat</button></div>
+
+<div id="messages" class="messages" aria-live="polite"><div class="message bot"><div class="mini-avatar">J</div><div><small>JenBot</small><p class="bubble">Hello! Welcome to JenBot. I'm here to help with basic questions. What would you like to talk about?</p><time>Just now</time></div></div></div>
+
+<div id="suggestions" class="suggestions"><button data-message="What can you do?">What can you do?</button><button data-message="What is Python?">What is Python?</button><button data-message="What time is it?">What time is it?</button></div>
+
+<form id="chatForm" class="composer"><label class="sr-only" for="messageInput">Your message</label><input id="messageInput" placeholder="Type your message here..." autocomplete="off" required><button type="submit">Send <span>➤</span></button></form>
+<p class="note">JenBot is a simple demo chatbot. It may not know every answer.</p>
+</section>
+
+<footer>© 2026 JenBot. Built with Python, Html, CSS and JavaScript.</footer>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

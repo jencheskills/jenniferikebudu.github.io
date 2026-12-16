@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop skincare, haircare, makeup and beauty essentials at JenBeauty Nigeria.">
+    <title>JenBeauty | Premium Beauty Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <a class="logo" href="#home">Jen<span>Beauty.</span></a>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="cart-button" onclick="openCart()">
+            🛒 Cart <span id="cart-count">0</span>
+        </button>
+        <button class="admin-button" onclick="openAdmin()">Admin</button>
+    </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO JENBEAUTY</p>
+        <h1>Your Beauty.<br><span>Your Confidence.</span></h1>
+        <p>Discover skincare, haircare, makeup and beauty essentials
+        selected to make your everyday self-care special.</p>
+        <a href="#shop" class="btn">Shop Collection</a>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=1000"
+        alt="Luxury beauty products">
+    </div>
+</section>
+
+<section class="benefits">
+    <span>✦ Quality Beauty Products</span>
+    <span>✦ Affordable Prices</span>
+    <span>✦ Easy WhatsApp Ordering</span>
+    <span>✦ Nationwide Delivery</span>
+</section>
+
+<section class="shop section" id="shop">
+    <div class="section-heading">
+        <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+        <h2>Shop Beauty Essentials</h2>
+        <p>Find your next beauty favourite.</p>
+    </div>
+
+    <div class="shop-tools">
+        <input type="search" id="search-input"
+        placeholder="Search products..." aria-label="Search products">
+
+        <select id="category-filter" aria-label="Filter by category">
+            <option value="All">All Categories</option>
+            <option value="Skincare">Skincare</option>
+            <option value="Haircare">Haircare</option>
+            <option value="Makeup">Makeup</option>
+            <option value="Bodycare">Bodycare</option>
+            <option value="Accessories">Accessories</option>
+        </select>
+    </div>
+
+    <div class="products" id="product-list"></div>
+    <p id="empty-message" class="empty-message" hidden>
+        No products found. Try another search.
+    </p>
+</section>
+
+<section class="promo">
+    <p class="eyebrow">YOUR BEAUTY, OUR PRIORITY</p>
+    <h2>Beauty Begins With Self-Care.</h2>
+    <p>Look beautiful. Feel confident. Celebrate yourself.</p>
+    <a href="#shop" class="btn">Explore Products</a>
+</section>
+
+<section class="about section" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=900"
+        alt="Beauty and skincare collection">
+    </div>
+    <div>
+        <p class="eyebrow">ABOUT JENBEAUTY</p>
+        <h2>Beauty, Care & Confidence.</h2>
+        <p>JenBeauty is your destination for skincare, haircare,
+        bodycare, makeup and beauty accessories.</p>
+        <p>We believe beauty is about self-care, confidence
+        and feeling good every day.</p>
+        <a href="#shop" class="btn">Shop With Us</a>
+    </div>
+</section>
+
+<section class="ordering section">
+    <div class="section-heading">
+        <p class="eyebrow">SIMPLE & CONVENIENT</p>
+        <h2>How To Order</h2>
+    </div>
+    <div class="steps">
+        <div><b>01</b><h3>Shop</h3><p>Choose your favourite products.</p></div>
+        <div><b>02</b><h3>Add to Cart</h3><p>Choose quantities and review your cart.</p></div>
+        <div><b>03</b><h3>Checkout</h3><p>Provide your delivery details.</p></div>
+        <div><b>04</b><h3>Confirm</h3><p>Send your order through WhatsApp.</p></div>
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <div class="section-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact JenBeauty</h2>
+        <p>Questions about products or deliveries? Contact us.</p>
+    </div>
+    <div class="contact-box">
+        <h3>We Are Happy To Help!</h3>
+        <p>WhatsApp: +234 816 934 3878</p>
+        <p>Email: jenbeauty@gmail.com</p>
+        <p>Location: Nigeria</p>
+        <p>Delivery charges and timelines are confirmed at checkout.</p>
+        <a id="contact-whatsapp" href="#" class="btn">Chat With Us</a>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo">Jen<span>Beauty.</span></a>
+    <p>Beauty. Confidence. Self-Care.</p>
+    <p>© 2026 JenBeauty. All Rights Reserved.</p>
+</footer>
+
+<!-- SHOPPING CART -->
+<div class="overlay" id="cart-overlay" onclick="closeCart()"></div>
+
+<aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+    <div class="panel-heading">
+        <h2>Your Shopping Cart</h2>
+        <button onclick="closeCart()" class="close-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-summary">
+        <h3>Total: <span id="cart-total">₦0</span></h3>
+        <button class="btn full-btn" onclick="openCheckout()">Proceed to Checkout</button>
+    </div>
+</aside>
+
+<!-- CHECKOUT -->
+<div class="modal" id="checkout-modal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeCheckout()">✕</button>
+        <h2>Complete Your Order</h2>
+        <p>Enter your details to prepare your WhatsApp order.</p>
+
+        <form id="checkout-form">
+            <label for="customer-name">Full Name</label>
+            <input id="customer-name" required placeholder="Your full name">
+
+            <label for="customer-phone">Phone Number</label>
+            <input id="customer-phone" required type="tel" placeholder="Your phone number">
+
+            <label for="customer-address">Delivery Address</label>
+            <textarea id="customer-address" required placeholder="Enter your delivery address"></textarea>
+
+            <label for="customer-note">Additional Note (optional)</label>
+            <textarea id="customer-note" placeholder="Any special instructions"></textarea>
+
+            <div class="checkout-total">
+                Order Total: <strong id="checkout-total">₦0</strong>
+            </div>
+
+            <button type="submit" class="btn full-btn">Send Order via WhatsApp</button>
+        </form>
+    </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div class="modal" id="admin-modal">
+    <div class="modal-content admin-content">
+        <button class="close-btn" onclick="closeAdmin()">✕</button>
+        <p class="eyebrow">STORE MANAGEMENT</p>
+        <h2>JenBeauty Admin</h2>
+
+        <form id="admin-login">
+            <label for="admin-password">Demo Admin PIN</label>
+            <input id="admin-password" type="password" placeholder="Enter admin PIN" required>
+            <button class="btn full-btn" type="submit">Access Dashboard</button>
+            <p class="small-note">Demo PIN: 1234. Replace this demo access with secure server-side authentication before publishing.</p>
+        </form>
+
+        <div id="admin-dashboard" hidden>
+            <div class="admin-stats">
+                <div><strong id="admin-product-count">0</strong><span>Products</span></div>
+                <div><strong id="admin-order-count">0</strong><span>Orders on this device</span></div>
+            </div>
+
+            <h3>Add New Product</h3>
+            <form id="product-form">
+                <label for="product-name">Product Name</label>
+                <input id="product-name" required placeholder="Product name">
+
+                <label for="product-category">Category</label>
+                <select id="product-category">
+                    <option>Skincare</option>
+                    <option>Haircare</option>
+                    <option>Makeup</option>
+                    <option>Bodycare</option>
+                    <option>Accessories</option>
+                </select>
+
+                <label for="product-price">Price (NGN)</label>
+                <input id="product-price" type="number" min="1" required placeholder="12500">
+
+                <label for="product-image">Image URL</label>
+                <input id="product-image" type="url" placeholder="https://example.com/image.jpg">
+
+                <label for="product-description">Description</label>
+                <textarea id="product-description" required placeholder="Product description"></textarea>
+
+                <button class="btn full-btn" type="submit">Add Product</button>
+            </form>
+
+            <h3>Manage Products</h3>
+            <div id="admin-product-list"></div>
+            <button class="logout-btn" onclick="adminLogout()">Log Out</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

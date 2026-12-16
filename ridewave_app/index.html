@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c2c">
+  <title>RideWave — Move Smarter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#">
+    <span class="brand-mark">R</span>
+    <span>ride<span class="brand-accent">wave</span></span>
+  </a>
+
+  <nav class="desktop-nav">
+    <a href="#book">Book a ride</a>
+    <a href="#how">How it works</a>
+    <a href="#safety">Safety</a>
+  </nav>
+
+  <div class="top-actions">
+    <button class="text-btn" id="driverBtn">Drive with us</button>
+    <button class="profile-btn" id="profileBtn">JD</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="book">
+
+  <div class="hero-copy">
+    <span class="eyebrow">
+      <span class="live-dot"></span>
+      YOUR CITY. YOUR RIDE.
+    </span>
+
+    <h1>Move freely.<br><span>Live fully.</span></h1>
+
+    <p>
+      Reliable rides around your city, whenever you need them.
+      Book in seconds and get there with confidence.
+    </p>
+
+    <div class="hero-stats">
+      <div><strong>24/7</strong><small>Ride access</small></div>
+      <div><strong>3</strong><small>Ride classes</small></div>
+      <div><strong>₦</strong><small>Local pricing</small></div>
+    </div>
+  </div>
+
+  <div class="booking-card">
+    <div class="card-heading">
+      <div>
+        <span class="eyebrow dark">LET'S GET YOU THERE</span>
+        <h2>Where to?</h2>
+      </div>
+      <span class="mini-icon">↗</span>
+    </div>
+
+    <div class="route-fields">
+      <div class="field-wrap">
+        <span class="route-dot pickup-dot"></span>
+        <label for="pickup">Pickup location</label>
+        <input
+          id="pickup"
+          type="text"
+          placeholder="Enter pickup point"
+          value="Your current location">
+      </div>
+
+      <div class="route-line"></div>
+
+      <div class="field-wrap">
+        <span class="route-dot drop-dot"></span>
+        <label for="destination">Destination</label>
+        <input
+          id="destination"
+          type="text"
+          placeholder="Where are you going?">
+      </div>
+    </div>
+
+    <div class="ride-label-row">
+      <span>Choose your ride</span>
+      <span class="muted">Estimated prices</span>
+    </div>
+
+    <div class="ride-options">
+      <button class="ride-option selected"
+        data-type="economy" data-base="900" data-km="180">
+        <span class="car-icon">🚗</span>
+        <span class="ride-name">Economy</span>
+        <strong>₦900+</strong>
+        <small>Everyday rides</small>
+      </button>
+
+      <button class="ride-option"
+        data-type="comfort" data-base="1400" data-km="240">
+        <span class="car-icon">🚙</span>
+        <span class="ride-name">Comfort</span>
+        <strong>₦1,400+</strong>
+        <small>Extra comfort</small>
+      </button>
+
+      <button class="ride-option"
+        data-type="premium" data-base="2200" data-km="340">
+        <span class="car-icon">🚘</span>
+        <span class="ride-name">Premium</span>
+        <strong>₦2,200+</strong>
+        <small>Premium cars</small>
+      </button>
+    </div>
+
+    <div class="estimate-row">
+      <span>Estimated trip fare</span>
+      <strong id="fare">₦900 – ₦1,200</strong>
+    </div>
+
+    <button class="primary-btn" id="bookBtn">
+      Find a ride <span>→</span>
+    </button>
+
+    <p class="fine-print">
+      Fare is an estimate and may change based on distance,
+      traffic and demand.
+    </p>
+
+    <div id="bookingMessage" class="booking-message"></div>
+  </div>
+</section>
+
+<section class="map-section">
+  <div class="map-copy">
+    <span class="eyebrow dark">RIDE WITH CONFIDENCE</span>
+    <h2>Your city,<br>within reach.</h2>
+    <p>
+      Choose your pickup and drop-off points, see your estimated
+      fare and request a ride. This demo map illustrates the
+      trip-planning experience.
+    </p>
+
+    <div class="map-legend">
+      <span><i class="legend-dot green"></i> Pickup</span>
+      <span><i class="legend-dot orange"></i> Destination</span>
+      <span><i class="legend-line"></i> Route preview</span>
+    </div>
+  </div>
+
+  <div class="map-art">
+    <div class="map-grid"></div>
+    <div class="street street-a"></div>
+    <div class="street street-b"></div>
+    <div class="street street-c"></div>
+    <div class="street street-d"></div>
+    <div class="street street-e"></div>
+
+    <div class="park park-one"></div>
+    <div class="park park-two"></div>
+    <div class="route-path"></div>
+
+    <div class="map-pin pin-start">
+      <span>●</span><small>Pickup</small>
+    </div>
+
+    <div class="map-pin pin-end">
+      <span>●</span><small>Drop-off</small>
+    </div>
+
+    <div class="map-label label-one">CENTRAL DISTRICT</div>
+    <div class="map-label label-two">CITY PARK</div>
+
+    <div class="map-car">🚗</div>
+
+    <div class="map-tag">
+      <span class="live-dot"></span>
+      Route preview
+    </div>
+  </div>
+</section>
+
+<section class="steps-section" id="how">
+  <div class="section-intro">
+    <span class="eyebrow dark">SIMPLE BY DESIGN</span>
+    <h2>Three steps.<br><span>One smooth ride.</span></h2>
+  </div>
+
+  <div class="steps">
+    <article class="step">
+      <span class="step-number">01</span>
+      <div class="step-icon">⌖</div>
+      <h3>Set your route</h3>
+      <p>Enter where you are and where you want to go.</p>
+    </article>
+
+    <article class="step">
+      <span class="step-number">02</span>
+      <div class="step-icon">🚘</div>
+      <h3>Choose your ride</h3>
+      <p>Pick the ride category that works for your journey.</p>
+    </article>
+
+    <article class="step">
+      <span class="step-number">03</span>
+      <div class="step-icon">✓</div>
+      <h3>Enjoy the trip</h3>
+      <p>Meet your driver and get to your destination safely.</p>
+    </article>
+  </div>
+</section>
+
+<section class="safety-banner" id="safety">
+  <div class="safety-icon">✦</div>
+
+  <div>
+    <span class="eyebrow">EVERY JOURNEY MATTERS</span>
+    <h2>Your safety comes first.</h2>
+    <p>
+      Ride details, driver information and trip status belong
+      in one easy-to-access place.
+    </p>
+  </div>
+
+  <button class="outline-btn" id="safetyBtn">
+    Explore safety <span>→</span>
+  </button>
+</section>
+</main>
+
+<footer>
+  <a class="brand footer-brand" href="#">
+    <span class="brand-mark">R</span>
+    <span>ride<span class="brand-accent">wave</span></span>
+  </a>
+
+  <span>© <span id="year"></span> RideWave. Move smarter.</span>
+  <span class="footer-note">A ride-booking prototype</span>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal-backdrop" id="modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+
+    <button class="modal-close" id="closeModal">×</button>
+
+    <div class="modal-icon">🚗</div>
+
+    <span class="eyebrow dark">RIDEWAVE</span>
+
+    <h2 id="modalTitle">Finding your ride</h2>
+
+    <p id="modalText">
+      We're looking for available drivers near your pickup point.
+    </p>
+
+    <div class="driver-preview">
+      <div class="driver-avatar">👨🏽‍✈️</div>
+
+      <div>
+        <strong>Sample driver profile</strong>
+        <small>Driver details appear after a real match</small>
+      </div>
+
+      <span class="rating">★ 4.9</span>
+    </div>
+
+    <div class="modal-actions">
+      <button class="primary-btn" id="confirmModal">Done</button>
+    </div>
+
+    <p class="fine-print">
+      Demo only — no driver is contacted and no ride is actually booked.
+    </p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

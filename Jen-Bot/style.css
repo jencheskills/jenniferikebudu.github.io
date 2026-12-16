@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root{--navy:#101d3a;--gold:#d5ad62;--ink:#18233a;--muted:#748096;--line:#e8ebf1}
+
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);background:radial-gradient(circle at 12% 10%,rgba(213,173,98,.13),transparent 28rem),#f4f6fa;font-family:'DM Sans',sans-serif}
+
+button,input{font:inherit}.page{width:min(100% - 32px,900px);margin:auto;padding:26px 0 20px}.topbar{display:flex;justify-content:space-between;align-items:center}
+
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font:800 22px Manrope,sans-serif}.brand-mark,.avatar,.mini-avatar{display:grid;place-items:center;color:var(--navy);background:linear-gradient(145deg,#f3dfb5,var(--gold));font-weight:800}
+
+.brand-mark{width:38px;height:38px;border-radius:12px}.online{font-size:13px;color:#536176;font-weight:600}.online i,.bot-info i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#28b779;margin-right:6px}
+
+.intro{text-align:center;padding:52px 0 28px}.eyebrow{color:#a47a35;font-size:11px;font-weight:700;letter-spacing:2px}.intro h1{margin:8px 0;color:var(--navy);font:800 clamp(32px,6vw,49px)/1.12 Manrope,sans-serif;letter-spacing:-2px}.intro h1 span{color:#b58b49}.intro>p:last-child{color:var(--muted);font-size:15px}
+
+.chat-card{max-width:720px;margin:auto;background:white;border:1px solid #e8ebf1;border-radius:20px;overflow:hidden;box-shadow:0 20px 60px #14244417}
+
+.chat-header{display:flex;align-items:center;gap:12px;padding:18px 22px;background:var(--navy);color:white}.avatar{width:43px;height:43px;flex:0 0 43px;border-radius:14px;font:800 19px Manrope}.bot-info{flex:1}.bot-info b{display:block;font:700 15px Manrope}.bot-info small{display:block;color:#c4ccda;margin-top:4px;font-size:12px}.bot-info i{width:7px;height:7px}
+
+.clear{padding:8px 11px;border:1px solid #ffffff40;border-radius:9px;color:#eef1f7;background:transparent;cursor:pointer;font-size:12px}.clear:hover{background:#ffffff18}
+
+.messages{height:350px;overflow-y:auto;display:flex;flex-direction:column;gap:20px;padding:24px 22px}.message{display:flex;align-items:flex-start;gap:10px}.message.user{justify-content:flex-end}.mini-avatar{width:30px;height:30px;flex:0 0 30px;border-radius:10px;font-size:13px}.message>div:last-child{max-width:min(78%,470px)}.message.user>div:last-child{display:flex;flex-direction:column;align-items:flex-end}
+
+.message small{display:block;margin:0 0 6px 2px;color:#778197;font-size:11px;font-weight:700}.bubble{margin:0;padding:12px 15px;border:1px solid var(--line);border-radius:4px 15px 15px 15px;background:#f6f7fa;color:#344057;font-size:13px;line-height:1.6;overflow-wrap:anywhere}.user .bubble{border-color:var(--navy);border-radius:15px 4px 15px 15px;background:var(--navy);color:white}.message time{display:block;margin:6px 3px 0;color:#9aa3b2;font-size:10px}
+
+.suggestions{display:flex;flex-wrap:wrap;gap:8px;padding:0 22px 17px}.suggestions button{padding:8px 12px;border:1px solid #e7dfd0;border-radius:20px;background:#fffaf0;color:#87652e;cursor:pointer;font-size:11px}.suggestions button:hover{border-color:var(--gold)}
+
+.composer{display:flex;gap:10px;padding:16px 20px;border-top:1px solid var(--line)}.composer input{min-width:0;flex:1;padding:13px 15px;border:1px solid #e3e7ee;border-radius:11px;outline:none;background:#fafbfc;font-size:13px}.composer input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d5ad6222}.composer button{min-width:94px;padding:0 16px;border:0;border-radius:11px;background:linear-gradient(135deg,#e7c98f,var(--gold));color:var(--navy);font-weight:700;cursor:pointer}.composer button span{margin-left:8px}.note{margin:0;padding:0 20px 15px;color:#9aa3b2;text-align:center;font-size:10px}footer{padding:25px 0 5px;color:#929bad;text-align:center;font-size:11px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+@media(max-width:600px){.page{padding-top:18px}.intro{padding:40px 6px 22px}.intro h1{letter-spacing:-1.3px}.chat-card{border-radius:16px}.chat-header{padding:15px}.messages{height:390px;padding:19px 14px}.suggestions{padding:0 14px 14px}.composer{padding:13px;gap:7px}.composer button{min-width:76px;padding:0 10px}}

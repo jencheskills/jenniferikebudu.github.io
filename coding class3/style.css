@@ -1,0 +1,82 @@
+/* General Reset */
+* { margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+body {font-family: 'Poppins', san-serif;
+background: black;
+color: white;
+line-height: 1.7;
+}
+
+
+/* Colour Variables */
+:root {--primary: #2563eb;
+--secondary: #60a5fa;
+--dark: #0b1120;
+--card: #111c32;
+--light: #cbd5e1;
+}
+
+
+/* Navigation Bar */
+header {
+background: purple;
+position: sticky;
+top: 0px;
+z-index: 100;
+border-bottom: 1px 
+solid black;
+}
+
+.navbar
+{max-width: 1200px; 
+margin: auto;
+padding: 20px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.logo {font-size: 20px;
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span{color: var(--secondary)
+}
+
+.nav-links
+{display: flex;
+ gap: 25px;
+list-style: none;
+}
+
+.nav-links
+a {text-decoration: none;
+color: var(--light);
+font-size: 14px;
+transition: 0.35;
+}
+
+.nav-links a:hover 
+{color: var(---secondary);
+}
+
+.image
+{
+border-radius: 50%;
+border: 4px solid navy;
+}
+
+.nav-btn
+{ 
+padding: 10px 22px;
+background: var(--primary);
+color: white;
+text-decoration: none;
+
+}

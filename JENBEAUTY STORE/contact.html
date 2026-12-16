@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | JenBeauty</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">Jen<span>Beauty</span></a>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a class="active" href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-banner">
+  <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+  <h1>Contact JenBeauty</h1>
+  <p>Questions, orders or enquiries? Let's talk.</p>
+</section>
+
+<section class="contact-section section">
+  <div class="contact-info">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2>Let's Connect</h2>
+    <p>We are happy to assist with product enquiries, orders and beauty shopping information.</p>
+    <div class="contact-item">
+      <h3>WhatsApp</h3>
+      <p>Chat with us about your orders.</p>
+    </div>
+    <div class="contact-item">
+      <h3>Location</h3>
+      <p>Nigeria – Online shopping and enquiries.</p>
+    </div>
+    <div class="contact-item">
+      <h3>Shopping Hours</h3>
+      <p>Contact us for current availability and assistance.</p>
+    </div>
+    <a href="#" class="btn whatsapp-link" id="contactWhatsApp">Chat on WhatsApp</a>
+  </div>
+  
+  
+<div class="contact-item">
+  <h3>WhatsApp</h3>
+  <p>+234 816 934 3878</p>
+  <a href="https://wa.me/2348169343878" target="_blank">
+    Chat with JenBeauty
+  </a>
+</div>
+
+<div class="contact-item">
+  <h3>Email Address</h3>
+  <p>
+    <a class="business-email" href="mailto:jenbeautystore@gmail.com">
+      jenbeautystore@gmail.com
+    </a>
+  </p>
+</div>
+
+
+  <form id="contactForm" class="contact-form">
+    <h2>Send an Enquiry</h2>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" required placeholder="Enter your name">
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" required placeholder="Enter your email">
+
+    <label for="message">Your Message</label>
+    <textarea id="message" rows="6" required placeholder="How can we help you?"></textarea>
+
+    <button type="submit" class="btn">Send Enquiry</button>
+    <p id="formMessage" role="status"></p>
+  </form>
+</section>
+
+<footer>
+  <a href="index.html" class="logo">Jen<span>Beauty</span></a>
+  <p>Beauty begins with confidence.</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="copyright">© <span class="year"></span> JenBeauty. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

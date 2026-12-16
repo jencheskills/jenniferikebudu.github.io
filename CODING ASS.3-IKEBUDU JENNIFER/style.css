@@ -1,0 +1,107 @@
+.heading {
+  background-color: white;
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.heading .sec-title {
+  color: blueviolet;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.heading .sec-subtitle {
+  color: darkslategray;
+  font-size: 20px;
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+  line-height: 1.5;
+}
+
+.heading .sec-subtitle span {
+  color: blueviolet;
+  font-weight: 500;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  width: 300px;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px black;
+  position: relative;
+  padding-top: 50px;
+}
+
+.icon-img {
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.icon-box img {
+  width: 100px;
+  height: 100px;
+  color: blueviolet;
+}
+
+.card h3 {
+  color: blueviolet;
+  font-size: px;
+  font-weight: 700;
+  margin: 15px 0;
+  letter-spacing: 0.5px;
+}
+
+.card ul {
+  text-align: left;
+  font-size: 18px;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+  color: darkslategray;
+  line-height: 1.5;
+}
+
+.card ul span {
+  color: blueviolet;
+  font-weight: 800;
+}
+
+.card p {
+  color: darkslategray;
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.card button {
+  background-color: blueviolet;
+  color: white;
+  border: none;
+  padding: 8px 22px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer
+}
+
+.card button:hover {
+  background-color: lightblue;
+}

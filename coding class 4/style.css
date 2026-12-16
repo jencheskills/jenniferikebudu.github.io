@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.box {
+  background-color: navy;
+  color: red;
+  padding: 30px;
+  text-align: center;
+  width: 300px;
+}

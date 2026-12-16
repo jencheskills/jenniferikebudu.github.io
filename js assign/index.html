@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Navigation Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <!-- WEBSITE LOGO -->
+            <a href="#" class="logo">
+                Dev<span> I.J. </span>
+            </a>
+
+            <!-- MENU LINKS -->
+            <ul class="nav-menu" id="navMenu">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About Us</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact Us</a></li>
+
+                <li class="mobile-button">
+                    <a href="#contact">Get Started</a>
+                </li>
+
+            </ul>
+
+            <!-- DESKTOP BUTTON -->
+            <a href="#contact" class="nav-button">
+                Get Started
+            </a>
+
+            <!-- HAMBURGER BUTTON -->
+            <button class="hamburger"
+                    id="hamburger"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- WEBSITE CONTENT -->
+    <main class="content" id="home">
+
+        <h1>Welcome to My Website</h1>
+
+        <p>
+            Learn how to build responsive websites
+            using HTML, CSS and JavaScript.
+        </p>
+
+        <a href="#about" class="content-button">
+            Explore More
+        </a>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

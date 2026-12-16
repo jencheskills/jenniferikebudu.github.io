@@ -1,0 +1,31 @@
+h1 { 
+    color: blue
+    font-size:30px;
+    font-family:Arial;
+}
+    
+p {color: red;
+    font-size: 20px;
+    font-family: Arial;}
+    
+h2 {color: blue;
+    font-size: 20px;
+    font-family: Arial;}
+    
+.boy {color: blue;
+    font-size:20px;
+    font-family:Arial;}
+    
+#girl{color: purple;}
+
+#lady{ color:orange;
+    font-size:20px;
+    font-family:Arial;}
+    line-height:0.9;
+
+.profile{color:dark pink;
+    font-size:20px;
+    font-family:Arial;}
+    line-height:0.9;
+    
+}

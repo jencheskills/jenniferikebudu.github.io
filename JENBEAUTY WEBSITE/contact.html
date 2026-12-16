@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="JenBeauty — skincare, haircare and beauty essentials."><title>Contact | JenBeauty</title><link rel="stylesheet" href="styles.css"></head><body>
+
+<div class="topbar">A little care, a lot of confidence · Shop beauty essentials with JenBeauty</div>
+<header class="site-header"><div class="container nav-wrap">
+<a class="logo" href="index.html">Jen<span>Beauty</span></a>
+<button class="menu-toggle icon-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+<nav id="main-nav">
+<a class="" href="index.html">Home</a>
+<a class="" href="about.html">About</a>
+<a class="" href="products.html">Products</a>
+<a class="active" href="contact.html">Contact</a>
+<button class="cart-trigger" onclick="openCart()">Cart <span class="cart-count" id="cart-count">0</span></button>
+</nav></div></header>
+<main>
+<section class="page-hero"><span class="eyebrow">We're happy to help</span><h1>Contact JenBeauty</h1><p>Have a product question or need help with an order? Reach out and we’ll be glad to assist.</p></section>
+<section class="section"><div class="container contact-grid"><div class="contact-panel"><span class="eyebrow">Let's connect</span><h2>We're one message away.</h2><p class="muted">For product enquiries, order confirmation and delivery information, contact us on WhatsApp.</p><div class="contact-detail"><strong>Ordering</strong><br><span class="muted">Add products to your cart and send your order through WhatsApp.</span></div><div class="contact-detail"><strong>Delivery</strong><br><span class="muted">Delivery availability and charges are confirmed when your order is received.</span></div><div class="contact-detail"><strong>Location</strong><br><span class="muted">Nigeria</span></div><a id="contact-whatsapp" class="button" href="#">Chat with JenBeauty on WhatsApp</a><p class="notice" style="margin-top:20px">Before publishing, replace the placeholder WhatsApp number in script.js with your active business number.</p></div>
+<form class="contact-form" onsubmit="event.preventDefault();alert('Thank you for your message. Please use the WhatsApp button to contact JenBeauty directly.');this.reset()"><h2>Send an enquiry</h2><p class="muted">Complete the form and use WhatsApp to send your enquiry.</p><div class="form-group"><label for="enquiry-name">Your name</label><input class="form-control" id="enquiry-name" required></div><div class="form-group"><label for="enquiry-email">Email address</label><input class="form-control" id="enquiry-email" type="email" required></div><div class="form-group"><label for="enquiry-message">How can we help?</label><textarea class="form-control" id="enquiry-message" required></textarea></div><button type="submit">Submit enquiry</button></form></div></section>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><div class="footer-logo">JenBeauty</div><p>Your beauty, skincare and haircare essentials — thoughtfully selected to help you feel confident every day.</p></div>
+<div><h4>Explore</h4><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About JenBeauty</a><a href="products.html">Shop products</a><a href="contact.html">Contact</a></div></div>
+<div><h4>Customer care</h4><p>Orders are confirmed through WhatsApp. Delivery fees, availability and payment details are confirmed before dispatch.</p><a href="contact.html">Get in touch →</a><p><span class="small-link" onclick="openAdmin()">Store admin</span></p></div>
+</div><div class="copyright">© 2026 JenBeauty. All rights reserved.</div></div></footer>
+
+<div class="overlay" id="cart-overlay" onclick="closeCart()"></div>
+<aside class="cart-panel" id="cart-panel"><div class="panel-head"><h2>Your shopping bag</h2><button class="icon-btn" onclick="closeCart()">✕</button></div>
+<div id="cart-items"><p>Your cart is currently empty.</p></div><div class="cart-total"><span>Total</span><span id="cart-total">₦0</span></div>
+<button style="width:100%" onclick="openCheckout()">Continue to order</button><p class="muted" style="font-size:.8rem">Delivery charges are confirmed separately.</p></aside>
+<div class="modal" id="checkout-modal"><div class="modal-card"><div class="modal-head"><h2>Complete your order</h2><button class="icon-btn" onclick="closeCheckout()">✕</button></div>
+<p class="muted">Enter your details. Your order summary will open in WhatsApp for confirmation.</p><form id="checkout-form">
+<div class="form-group"><label for="customer-name">Full name *</label><input class="form-control" id="customer-name" required></div>
+<div class="form-group"><label for="customer-phone">Phone number *</label><input class="form-control" id="customer-phone" type="tel" required></div>
+<div class="form-group"><label for="customer-address">Delivery address *</label><textarea class="form-control" id="customer-address" required></textarea></div>
+<div class="form-group"><label for="customer-note">Additional note (optional)</label><textarea class="form-control" id="customer-note"></textarea></div>
+<p><strong>Order total: <span id="checkout-total">₦0</span></strong></p><button type="submit" style="width:100%">Send order via WhatsApp</button></form></div></div>
+<div class="modal" id="admin-modal"><div class="modal-card"><div class="modal-head"><h2>Store administration</h2><button class="icon-btn" onclick="closeAdmin()">✕</button></div>
+<form id="admin-login"><div class="form-group"><label for="admin-password">Demo admin PIN</label><input class="form-control" id="admin-password" type="password" required></div><button type="submit">Sign in</button></form>
+<div id="admin-dashboard" hidden><p>Products: <strong id="admin-product-count">0</strong> · Saved orders: <strong id="admin-order-count">0</strong></p>
+<h3>Add a product</h3><form id="product-form"><div class="form-group"><label for="product-name">Product name</label><input class="form-control" id="product-name" required></div>
+<div class="form-group"><label for="product-category">Category</label><select class="form-control" id="product-category"><option>Skincare</option><option>Haircare</option><option>Makeup</option><option>Bodycare</option></select></div>
+<div class="form-group"><label for="product-price">Price (NGN)</label><input class="form-control" id="product-price" type="number" min="1" required></div>
+<div class="form-group"><label for="product-image">Image URL (optional)</label><input class="form-control" id="product-image" type="url"></div>
+<div class="form-group"><label for="product-description">Description</label><textarea class="form-control" id="product-description" required></textarea></div><button type="submit">Add product</button></form>
+<h3>Manage products</h3><div id="admin-product-list"></div><p class="notice">Demo only: products and orders are saved in this browser. The PIN is not secure. A live store needs a secure backend and payment integration.</p><button class="outline" onclick="adminLogout()">Log out</button></div></div></div>
+
+<script src="script.js"></script></body></html>
